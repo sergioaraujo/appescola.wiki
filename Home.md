@@ -1,0 +1,2 @@
+Welcome to the appescola wiki!
+`<a href="https://sourceforge.net/projects/appescola/files/latest/download"><img alt="Download App Escola" src="https://a.fsdn.com/con/app/sf-download-button" width=276 height=48 srcset="https://a.fsdn.com/con/app/sf-download-button?button_size=2x 2x"></a>`
